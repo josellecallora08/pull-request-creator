@@ -1,0 +1,11 @@
+/.env
+/venv
+.env.local
+.env.*.local
+.DS_Store
+node_modules
+dist
+npm-debug.log*
+yarn-debug.log*
+.env
+
